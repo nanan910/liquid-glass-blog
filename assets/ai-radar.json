@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:05:54.807Z",
+  "updatedAt": "2026-11-29T22:48:04.700Z",
   "sourceCount": 5,
   "items": [
     {
@@ -7,39 +7,39 @@
       "title": "alesha-pro/llm.asm",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "meta": "Stars 3492"
+      "meta": "Stars 3670"
     },
     {
       "source": "Hacker News",
-      "title": "Can outsourcing companies survive AI?",
+      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.tob.ba/",
-      "meta": "3 points"
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "14495 likes"
+      "meta": "14496 likes"
     },
     {
       "source": "DEV",
-      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "summary": "Math says always. Code says until it doesn't.   TL;DR: I read a WIRED story about using math to prove...",
-      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-      "meta": "40 reactions"
+      "title": "No model grades the model. Then who grades the gate?",
+      "summary": "Sarvar Nadaf built a gate that rejects an AI agent's pull request when the agent cannot prove the...",
+      "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+      "meta": "4 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://sopilot.net/zh/hot-tweets",
+      "url": "https://x.com/realNyarime/status/2127117457517400351?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
+    "https://rsshub.rssforever.com/landiannews/tag/claude returned 503",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
