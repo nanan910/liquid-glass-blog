@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:34:13.963Z",
+  "updatedAt": "2026-11-29T16:05:54.807Z",
   "sourceCount": 5,
   "items": [
     {
@@ -7,34 +7,34 @@
       "title": "alesha-pro/llm.asm",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "meta": "Stars 3177"
+      "meta": "Stars 3492"
     },
     {
       "source": "Hacker News",
-      "title": "Airgap MCP on Mcprush",
+      "title": "Can outsourcing companies survive AI?",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://mcprush.com/dhruvil-codes/airgap-mcp",
-      "meta": "1 points"
+      "url": "https://www.tob.ba/",
+      "meta": "3 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "14494 likes"
+      "meta": "14495 likes"
     },
     {
       "source": "DEV",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "summary": "Every week, there's a new AI model.  GPT, Claude, Gemini, DeepSeek... and then comes Pro, Flash,...",
-      "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-      "meta": "29 reactions"
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "summary": "Math says always. Code says until it doesn't.   TL;DR: I read a WIRED story about using math to prove...",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "meta": "40 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/yetone/status/2126916411025137941?sid=ai-tweet-reply",
+      "url": "https://sopilot.net/zh/hot-tweets",
       "meta": "热帖"
     }
   ],
