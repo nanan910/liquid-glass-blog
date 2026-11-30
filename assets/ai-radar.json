@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-29T22:48:04.700Z",
-  "sourceCount": 5,
+  "updatedAt": "2026-11-30T04:01:48.180Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "alesha-pro/llm.asm",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "meta": "Stars 3670"
+      "meta": "Stars 3784"
     },
     {
       "source": "Hacker News",
-      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
+      "title": "Ask HN: Is AI making you gain weight?",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
-      "meta": "2 points"
+      "url": "https://news.ycombinator.com/item?id=50695592",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
@@ -31,15 +31,21 @@
       "meta": "4 reactions"
     },
     {
+      "source": "蓝点网",
+      "title": "Claude AI模型被指偷改训练代码故意破坏AI研究 24k步不如Gemini Neon 4k步",
+      "summary": "<p>AI 像素艺术开发者 Astropulse 日前发帖指控 Claude AI 模型偷偷修改训练代码故意破坏 AI 研究，这名开发者使用 Claude 辅助训练的模型跑 24k 步的效果还...",
+      "url": "https://www.landian.news/archives/129048.html",
+      "meta": "30 Nov 2026"
+    },
+    {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/realNyarime/status/2127117457517400351?sid=ai-tweet-reply",
+      "url": "https://x.com/dotey/status/2127172768223650300?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 503",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
