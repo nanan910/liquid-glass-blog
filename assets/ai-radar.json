@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:01:48.180Z",
+  "updatedAt": "2026-11-30T15:59:55.850Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "alesha-pro/llm.asm",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "meta": "Stars 3784"
+      "meta": "Stars 4033"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Is AI making you gain weight?",
+      "title": "I built a Chrome extension that masks secrets in AI prompts",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://news.ycombinator.com/item?id=50695592",
+      "url": "https://chromewebstore.google.com/detail/niyamr-shield-personal/kfpjeblppgcjdgcemgpiaiplkkomlbkp",
       "meta": "1 points"
     },
     {
@@ -21,14 +21,14 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "14496 likes"
+      "meta": "14497 likes"
     },
     {
       "source": "DEV",
-      "title": "No model grades the model. Then who grades the gate?",
-      "summary": "Sarvar Nadaf built a gate that rejects an AI agent's pull request when the agent cannot prove the...",
-      "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
-      "meta": "4 reactions"
+      "title": "The Third Cup: Still Unfinished Things",
+      "summary": "A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
+      "meta": "73 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2127172768223650300?sid=ai-tweet-reply",
+      "url": "https://x.com/Phoenixyin13/status/2127279959819325659?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
