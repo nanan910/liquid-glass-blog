@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-01T06:42:33.577Z",
+  "updatedAt": "2026-12-02T04:09:45.047Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "alesha-pro/llm.asm",
-      "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "meta": "Stars 4320"
+      "title": "sol1560/Captae",
+      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "url": "https://github.com/sol1560/Captae",
+      "meta": "Stars 1694"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: How do you keep up with AI?",
+      "title": "AgentGraph – A local-first graph of your online context for AI agents (MCP)",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://news.ycombinator.com/item?id=50711426",
-      "meta": "2 points"
+      "url": "https://agentgraph.simonwa.de/",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "14499 likes"
+      "meta": "14502 likes"
     },
     {
       "source": "DEV",
-      "title": "The Third Cup: Still Unfinished Things",
-      "summary": "A Young Visitor, an Old Story, and a Conversation That Continues.     It was a quiet Monday afternoon...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
-      "meta": "97 reactions"
+      "title": "I didn't know what a \"git forge\" was until last month",
+      "summary": "We recently announced a partnership with Entire, the Git forge for agent-human collaboration.  Do you...",
+      "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
+      "meta": "50 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "A社公布引发恐慌的密码学论文：涉及后量子密码学 并非破解RSA2048算法",
-      "summary": "<p>从上周末开始就有消息称 RSA2048 算法可能被破解，相关谣言非常多以至于部分营销号甚至呼吁大家都立即修改所有密码。而传闻中未具名的 AI 实验室现在被证明是 A 社，A 社利用内部测...",
-      "url": "https://www.landian.news/archives/129064.html",
-      "meta": "01 Dec 2026"
+      "title": "Claude for Apple Watch正式发布 支持在手表上切换模型或语音对话",
+      "summary": "<p>A 社日前推出 Claude for Apple Watch 应用，用户现在可以直接通过苹果手表与 Claude 进行语音对话、发起新对话或者继续已有的讨论。该应用面向包括免费版在内的所...",
+      "url": "https://www.landian.news/archives/155016.html",
+      "meta": "02 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/CuiMao/status/2127485289149137139?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2127860107996454939?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
