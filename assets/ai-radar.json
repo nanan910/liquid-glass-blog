@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-02T04:09:45.047Z",
+  "updatedAt": "2026-12-03T04:09:28.751Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "sol1560/Captae",
-      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "url": "https://github.com/sol1560/Captae",
-      "meta": "Stars 1694"
+      "title": "wrong-nebula/forma",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "meta": "Stars 1371"
     },
     {
       "source": "Hacker News",
-      "title": "AgentGraph – A local-first graph of your online context for AI agents (MCP)",
+      "title": "Free Online AI Christmas Card Maker – Editable Templates",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://agentgraph.simonwa.de/",
+      "url": "https://aichristmascards.org/",
       "meta": "1 points"
     },
     {
@@ -21,27 +21,27 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "14502 likes"
+      "meta": "13707 likes"
     },
     {
       "source": "DEV",
-      "title": "I didn't know what a \"git forge\" was until last month",
-      "summary": "We recently announced a partnership with Entire, the Git forge for agent-human collaboration.  Do you...",
-      "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k",
-      "meta": "50 reactions"
+      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
+      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
+      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
+      "meta": "19 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude for Apple Watch正式发布 支持在手表上切换模型或语音对话",
-      "summary": "<p>A 社日前推出 Claude for Apple Watch 应用，用户现在可以直接通过苹果手表与 Claude 进行语音对话、发起新对话或者继续已有的讨论。该应用面向包括免费版在内的所...",
-      "url": "https://www.landian.news/archives/155016.html",
-      "meta": "02 Dec 2026"
+      "title": "Claude Code调整会话压缩：多数1M模型默认降至400K 用户亦可改回来",
+      "summary": "<p>A 社正在为 Claude Code 逐步推出新的自动压缩默认设置，多数原生支持 1M 窗口的模型，将从接近 1M 时压缩改为使用约 400K 的自动压缩窗口。这项调整旨在减少长会话后续...",
+      "url": "https://www.landian.news/archives/155022.html",
+      "meta": "03 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2127860107996454939?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2128164455532114058?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
