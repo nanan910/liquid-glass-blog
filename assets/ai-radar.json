@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:03:36.786Z",
+  "updatedAt": "2026-12-04T22:07:04.661Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 6839"
+      "meta": "Stars 7568"
     },
     {
       "source": "Hacker News",
-      "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+      "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
       "meta": "1 points"
     },
     {
@@ -25,10 +25,10 @@
     },
     {
       "source": "DEV",
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-      "meta": "34 reactions"
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "meta": "56 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/oran_ge/status/2128652334557184258?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2128924209925738989?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
