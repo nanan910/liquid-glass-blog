@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:09:28.751Z",
+  "updatedAt": "2026-12-04T05:28:38.456Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 1371"
+      "meta": "Stars 5751"
     },
     {
       "source": "Hacker News",
-      "title": "Free Online AI Christmas Card Maker – Editable Templates",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://aichristmascards.org/",
-      "meta": "1 points"
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13707 likes"
+      "meta": "13708 likes"
     },
     {
       "source": "DEV",
-      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
-      "summary": "I broke SQS, Step Functions and Lambda. A read-only AI agent named each cause in 2 to 6 seconds. Then I found my own code had told it two of them.",
-      "url": "https://dev.to/aws-builders/my-read-only-ai-agent-found-3-aws-root-causes-in-seconds-then-i-learned-why-it-was-never-wrong-1odd",
-      "meta": "19 reactions"
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "summary": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "meta": "27 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2128164455532114058?sid=ai-tweet-reply",
+      "url": "https://x.com/Layla_KCEX/status/2128562385518805063?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
