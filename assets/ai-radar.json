@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:07:04.661Z",
+  "updatedAt": "2026-12-05T03:45:10.940Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,14 +7,14 @@
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 7568"
+      "meta": "Stars 7937"
     },
     {
       "source": "Hacker News",
-      "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
+      "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
-      "meta": "1 points"
+      "url": "https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2128924209925738989?sid=ai-tweet-reply",
+      "url": "https://x.com/_FORAB/status/2129005545340411970?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
