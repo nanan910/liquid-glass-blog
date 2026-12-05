@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:05:20.163Z",
+  "updatedAt": "2026-12-05T21:25:32.934Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 8702"
+      "meta": "Stars 9543"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: LookPose AI – Visual pose studio and Chrome side-panel virtual try-on",
+      "title": "The answer to AI is engineering",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://lookposeai.com/",
+      "url": "https://ghuntley.com/answer/",
       "meta": "1 points"
     },
     {
@@ -25,10 +25,10 @@
     },
     {
       "source": "DEV",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "meta": "72 reactions"
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "meta": "51 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/CuiMao/status/2129051035939582081?sid=ai-tweet-reply",
+      "url": "https://sopilot.net/zh/hot-tweets",
       "meta": "热帖"
     }
   ],
