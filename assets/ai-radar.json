@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:34:51.383Z",
+  "updatedAt": "2026-12-06T20:06:57.644Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 10613"
+      "meta": "Stars 11050"
     },
     {
       "source": "Hacker News",
-      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+      "title": "Podcast: Using AI to design a drug against disordered proteins [video]",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://news.bloomberglaw.com/artificial-intelligence/why-growing-ai-adoption-raises-alarms-about-privacy-explainer",
-      "meta": "2 points"
+      "url": "https://www.youtube.com/watch?v=wcSPRh_1r6s",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13710 likes"
+      "meta": "13711 likes"
     },
     {
       "source": "DEV",
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "meta": "67 reactions"
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "meta": "19 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/AdrianPunk115/status/2129500998553268464?sid=ai-tweet-reply",
+      "url": "https://x.com/turingou/status/2129616895494263019?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
