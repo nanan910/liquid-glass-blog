@@ -1,45 +1,51 @@
 {
-  "updatedAt": "2026-12-06T02:38:19.365Z",
-  "sourceCount": 5,
+  "updatedAt": "2026-12-06T11:34:51.383Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "wrong-nebula/forma",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 9927"
+      "meta": "Stars 10613"
     },
     {
       "source": "Hacker News",
-      "title": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
-      "meta": "1 points"
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/why-growing-ai-adoption-raises-alarms-about-privacy-explainer",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13711 likes"
+      "meta": "13710 likes"
     },
     {
       "source": "DEV",
       "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
       "summary": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
       "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "meta": "54 reactions"
+      "meta": "67 reactions"
+    },
+    {
+      "source": "蓝点网",
+      "title": "Claude Code调整会话压缩：多数1M模型默认降至400K 用户亦可改回来",
+      "summary": "<p>A 社正在为 Claude Code 逐步推出新的自动压缩默认设置，多数原生支持 1M 窗口的模型，将从接近 1M 时压缩改为使用约 400K 的自动压缩窗口。这项调整旨在减少长会话后续...",
+      "url": "https://www.landian.news/archives/155022.html",
+      "meta": "03 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/qinbafrank/status/2129356529715523969?sid=ai-tweet-reply",
+      "url": "https://x.com/AdrianPunk115/status/2129500998553268464?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
