@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-07T11:22:39.576Z",
+  "updatedAt": "2026-12-08T00:42:01.501Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "wrong-nebula/forma",
+      "title": "wrong-nebula/sculta",
       "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/forma",
-      "meta": "Stars 12033"
+      "url": "https://github.com/wrong-nebula/sculta",
+      "meta": "Stars 12720"
     },
     {
       "source": "Hacker News",
-      "title": "Toward a university AI testing station",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://hollisrobbinsanecdotal.substack.com/p/toward-university-ai-testing-stations",
-      "meta": "1 points"
+      "url": "https://ai-circular-economy.com/",
+      "meta": "25 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13714 likes"
+      "meta": "13716 likes"
     },
     {
       "source": "DEV",
-      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-      "summary": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a...",
-      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-      "meta": "51 reactions"
+      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+      "summary": "So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read...",
+      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+      "meta": "37 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/lidangzzz/status/2129608456621453505?sid=ai-tweet-reply",
+      "url": "https://x.com/oran_ge/status/2130087857398464706?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
