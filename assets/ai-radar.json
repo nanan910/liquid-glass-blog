@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-08T23:19:54.045Z",
+  "updatedAt": "2026-12-09T07:50:55.069Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "wrong-nebula/sculta",
-      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "meta": "Stars 13917"
+      "title": "HKUDS/Game-Anything",
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "meta": "Stars 3767"
     },
     {
       "source": "Hacker News",
-      "title": "Microsoft says AI models converse using \"language\" humans don't understand",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "meta": "4 points"
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "meta": "3 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13714 likes"
+      "meta": "13715 likes"
     },
     {
       "source": "DEV",
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "summary": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
-      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "meta": "97 reactions"
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "meta": "62 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude AI模型已限制用户寻找P-256算法弱点 相关会话被安全机制拦截",
-      "summary": "<p>据 X 网友 @Hrkrshnn 分享的截图，A 社目前已经在模型层面部署新的安全机制用于拦截用户借助模型寻找 P-256 算法弱点。不过此前 Anthropic 和 OpenAI 也确...",
-      "url": "https://www.landian.news/archives/155295.html",
-      "meta": "07 Dec 2026"
+      "title": "A社更新使用政策，禁止使用Claude研究破解现有的密码学算法",
+      "summary": "<p>Anthropic 日前更新 Claude 使用政策，禁止用户利用模型开发破解被广泛使用的密码算法，也禁止为此求解相关算法安全性依赖的数学问题。A 社还同步加强模型防护，不过该公司也承认...",
+      "url": "https://www.landian.news/archives/155522.html",
+      "meta": "09 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/zemummy1/status/2130356586526999019?sid=ai-tweet-reply",
+      "url": "https://x.com/xiaomustock/status/2130503306166620285?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
