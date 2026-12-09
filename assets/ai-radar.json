@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:50:55.069Z",
+  "updatedAt": "2026-12-09T23:13:31.990Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "HKUDS/Game-Anything",
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "meta": "Stars 3767"
+      "meta": "Stars 4633"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "meta": "3 points"
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13715 likes"
+      "meta": "13716 likes"
     },
     {
       "source": "DEV",
-      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-      "summary": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-      "meta": "62 reactions"
+      "title": "What Actually Determines AI Agent Runtime",
+      "summary": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
+      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "meta": "39 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/xiaomustock/status/2130503306166620285?sid=ai-tweet-reply",
+      "url": "https://x.com/CuiMao/status/2130776893523923260?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
