@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:13:31.990Z",
+  "updatedAt": "2026-12-10T11:28:20.434Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "HKUDS/Game-Anything",
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "meta": "Stars 4633"
+      "meta": "Stars 5531"
     },
     {
       "source": "Hacker News",
-      "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
+      "title": "Show HN: Millisecond sandboxes for AI agents (V8 isolates → microVMs)",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
+      "url": "https://podyard.dev",
       "meta": "2 points"
     },
     {
@@ -25,23 +25,23 @@
     },
     {
       "source": "DEV",
-      "title": "What Actually Determines AI Agent Runtime",
-      "summary": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
-      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-      "meta": "39 reactions"
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who...",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "meta": "64 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "A社更新使用政策，禁止使用Claude研究破解现有的密码学算法",
-      "summary": "<p>Anthropic 日前更新 Claude 使用政策，禁止用户利用模型开发破解被广泛使用的密码算法，也禁止为此求解相关算法安全性依赖的数学问题。A 社还同步加强模型防护，不过该公司也承认...",
-      "url": "https://www.landian.news/archives/155522.html",
-      "meta": "09 Dec 2026"
+      "title": "Claude团队建议开发者使用内置命令审计和清理智能体规则 可以提高效率和节省成本",
+      "summary": "<p>Claude 团队在面向开发者发布的新博客中表示，随着模型能力持续提升，部分为旧模型设计的固定流程和反复检查步骤可能不再改善结果，反而会增加时间和成本。团队建议开发者们检查智能体框架中的...",
+      "url": "https://www.landian.news/archives/155537.html",
+      "meta": "10 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/CuiMao/status/2130776893523923260?sid=ai-tweet-reply",
+      "url": "https://x.com/tychozzz/status/2130929437323702716?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
