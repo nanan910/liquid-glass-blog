@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:28:20.434Z",
+  "updatedAt": "2026-12-11T04:40:08.294Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "HKUDS/Game-Anything",
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "meta": "Stars 5531"
+      "meta": "Stars 5900"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Millisecond sandboxes for AI agents (V8 isolates → microVMs)",
+      "title": "AI Probably Didn't Delete My Home Directory",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://podyard.dev",
-      "meta": "2 points"
+      "url": "https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13716 likes"
+      "meta": "13720 likes"
     },
     {
       "source": "DEV",
-      "title": "The 36 Stratagems: Beyond the Final Page",
-      "summary": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who...",
-      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "meta": "64 reactions"
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "summary": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "meta": "37 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/tychozzz/status/2130929437323702716?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2131066750422937812?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
