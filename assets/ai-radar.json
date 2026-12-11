@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:40:08.294Z",
+  "updatedAt": "2026-12-11T21:47:01.492Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "HKUDS/Game-Anything",
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "meta": "Stars 5900"
+      "meta": "Stars 6201"
     },
     {
       "source": "Hacker News",
-      "title": "AI Probably Didn't Delete My Home Directory",
+      "title": "No-GPU: Train and serve your own models, pay per token",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory",
+      "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
       "meta": "1 points"
     },
     {
@@ -25,23 +25,23 @@
     },
     {
       "source": "DEV",
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "summary": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "meta": "37 reactions"
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "meta": "42 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude团队建议开发者使用内置命令审计和清理智能体规则 可以提高效率和节省成本",
-      "summary": "<p>Claude 团队在面向开发者发布的新博客中表示，随着模型能力持续提升，部分为旧模型设计的固定流程和反复检查步骤可能不再改善结果，反而会增加时间和成本。团队建议开发者们检查智能体框架中的...",
-      "url": "https://www.landian.news/archives/155537.html",
-      "meta": "10 Dec 2026"
+      "title": "Claude Duet个人助手结束预览并取消候补名单 现在付费订阅用户都可以使用",
+      "summary": "<p>A 社日前宣布 Claude Duet 个人助手结束研究预览并取消候补名单，现在全球 150 多个国家和地区的 Claude AI 付费订阅用户都可以使用。这款 AI 智能体可以连接邮件...",
+      "url": "https://www.landian.news/archives/155670.html",
+      "meta": "11 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2131066750422937812?sid=ai-tweet-reply",
+      "url": "https://x.com/Stanleysobest/status/2131428052068708828?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
