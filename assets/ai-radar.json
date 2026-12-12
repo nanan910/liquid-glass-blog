@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:47:01.492Z",
+  "updatedAt": "2026-12-12T11:45:15.120Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "HKUDS/Game-Anything",
       "summary": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "meta": "Stars 6201"
+      "meta": "Stars 6356"
     },
     {
       "source": "Hacker News",
-      "title": "No-GPU: Train and serve your own models, pay per token",
+      "title": "We couldn't find an AI playground with prompt forking, so we built our own",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+      "url": "https://getpleione.com/en",
       "meta": "1 points"
     },
     {
@@ -21,14 +21,14 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13720 likes"
+      "meta": "13721 likes"
     },
     {
       "source": "DEV",
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "summary": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-      "meta": "42 reactions"
+      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+      "summary": "👋 Hey Necoz!  This is my first post here, and I’m really happy to join you 💚   LLMs can generate...",
+      "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+      "meta": "37 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/Stanleysobest/status/2131428052068708828?sid=ai-tweet-reply",
+      "url": "https://x.com/dotey/status/2131604945707397377?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
