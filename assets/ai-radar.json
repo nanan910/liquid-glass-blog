@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:06:16.807Z",
+  "updatedAt": "2026-12-13T19:24:27.879Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "51bodila/all-uncensored-ai",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "meta": "Stars 5858"
+      "meta": "Stars 6160"
     },
     {
       "source": "Hacker News",
-      "title": "Meta to Ban Third-Party AI Agents via WhatsApp",
+      "title": "Show HN: Mythra – AI Production Studio",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
-      "meta": "4 points"
+      "url": "https://github.com/Subsidy2032/Mythra",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13724 likes"
+      "meta": "13726 likes"
     },
     {
       "source": "DEV",
-      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
-      "summary": "I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see...",
-      "url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
-      "meta": "4 reactions"
+      "title": "The Keynote Had Me at Hello",
+      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest...",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "meta": "33 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2131909617349480880?sid=ai-tweet-reply",
+      "url": "https://x.com/realNyarime/status/2132143515216065022?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
