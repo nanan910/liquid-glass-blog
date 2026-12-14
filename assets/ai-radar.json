@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:24:27.879Z",
+  "updatedAt": "2026-12-14T08:41:50.381Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,41 +7,41 @@
       "title": "51bodila/all-uncensored-ai",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "meta": "Stars 6160"
+      "meta": "Stars 6411"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Mythra – AI Production Studio",
+      "title": "Show HN: AI Talk Behind – Local break-room board where CLI AIs roast you",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://github.com/Subsidy2032/Mythra",
-      "meta": "2 points"
+      "url": "https://github.com/epoko77-ai/ai-talk-behind",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13726 likes"
+      "meta": "13728 likes"
     },
     {
       "source": "DEV",
-      "title": "The Keynote Had Me at Hello",
-      "summary": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest...",
-      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
-      "meta": "33 reactions"
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "meta": "44 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude Duet个人助手结束预览并取消候补名单 现在付费订阅用户都可以使用",
-      "summary": "<p>A 社日前宣布 Claude Duet 个人助手结束研究预览并取消候补名单，现在全球 150 多个国家和地区的 Claude AI 付费订阅用户都可以使用。这款 AI 智能体可以连接邮件...",
-      "url": "https://www.landian.news/archives/155670.html",
-      "meta": "11 Dec 2026"
+      "title": "Claude状态页改按请求成功率统计 出现529过载错误也会计入故障以公开显示",
+      "summary": "<p>A 社日前宣布更新 Claude Status 状态页的可用性统计方式：新的数据基于实际请求成功率计算，而不再只依据已发布的故障事件 (故障事件通常由工程师添加)。</p> <p>改版后...",
+      "url": "https://www.landian.news/archives/155825.html",
+      "meta": "14 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/realNyarime/status/2132143515216065022?sid=ai-tweet-reply",
+      "url": "https://x.com/geniusvczh/status/2132357579133366505?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
