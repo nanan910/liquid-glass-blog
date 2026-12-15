@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:41:50.381Z",
+  "updatedAt": "2026-12-15T06:21:09.522Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "51bodila/all-uncensored-ai",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "meta": "Stars 6411"
+      "meta": "Stars 6728"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: AI Talk Behind – Local break-room board where CLI AIs roast you",
+      "title": "How difficult is it to make AI video gen more realistic for frontier models?",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://github.com/epoko77-ai/ai-talk-behind",
-      "meta": "1 points"
+      "url": "https://news.ycombinator.com/item?id=50901528",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13728 likes"
+      "meta": "13726 likes"
     },
     {
       "source": "DEV",
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
-      "summary": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
-      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
-      "meta": "44 reactions"
+      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "meta": "88 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/geniusvczh/status/2132357579133366505?sid=ai-tweet-reply",
+      "url": "https://x.com/lidangzzz/status/2132691047801118862?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
