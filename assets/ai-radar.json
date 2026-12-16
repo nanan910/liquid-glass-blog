@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:34:17.121Z",
+  "updatedAt": "2026-12-16T14:05:14.583Z",
   "sourceCount": 5,
   "items": [
     {
@@ -7,34 +7,34 @@
       "title": "walidboulanouar/freefall",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
-      "meta": "Stars 7712"
+      "meta": "Stars 14318"
     },
     {
       "source": "Hacker News",
-      "title": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+      "title": "AI Visibility Done for You",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "meta": "6 points"
+      "url": "https://www.cytd.ai/",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13726 likes"
+      "meta": "13727 likes"
     },
     {
       "source": "DEV",
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "meta": "23 reactions"
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "meta": "68 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/TaNGSoFT/status/2132926764578168989?sid=ai-tweet-reply",
+      "url": "https://x.com/BroBean88/status/2133108898252894369?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
