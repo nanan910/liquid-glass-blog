@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:26:17.510Z",
+  "updatedAt": "2026-12-17T15:59:04.696Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "walidboulanouar/freefall",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
-      "meta": "Stars 22064"
+      "meta": "Stars 24111"
     },
     {
       "source": "Hacker News",
-      "title": "The State of Rhode Island et al. vs. OpenAI et al.",
+      "title": "Alignment is for developers not agents",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://riag.ri.gov/ai",
-      "meta": "2 points"
+      "url": "https://news.ycombinator.com/item?id=50937775",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13727 likes"
+      "meta": "13728 likes"
     },
     {
       "source": "DEV",
       "title": "The Third Cup: Less Is More",
       "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
       "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "meta": "69 reactions"
+      "meta": "90 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2133289136798998681?sid=ai-tweet-reply",
+      "url": "https://x.com/94vanAI/status/2133358513774801196?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
