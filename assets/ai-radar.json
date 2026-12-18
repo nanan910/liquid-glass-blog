@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:49:17.557Z",
+  "updatedAt": "2026-12-18T04:40:53.708Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,14 +7,14 @@
       "title": "walidboulanouar/freefall",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
-      "meta": "Stars 25694"
+      "meta": "Stars 26778"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic launches quick write universal dictation through Claude desktop app",
+      "title": "How one AI tool is supercharging hacking",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "meta": "1 points"
+      "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "meta": "3 points"
     },
     {
       "source": "Hugging Face",
@@ -28,20 +28,20 @@
       "title": "The Third Cup: Less Is More",
       "summary": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
       "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
-      "meta": "94 reactions"
+      "meta": "97 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude频繁封号还不退款引起众怒 A社员工称治理滥用时误封部分正常账号",
-      "summary": "<p>近期有多名 Claude 付费用户在社交网站上投诉称，账号被 A 社突然封禁后提交申诉未得到有效处理，甚至 A 社也不向用户提供退款。例如有用户刚开通 Claude Ultra 订阅就被...",
-      "url": "https://www.landian.news/archives/156138.html",
-      "meta": "17 Dec 2026"
+      "title": "A社推出Claude快捷登录功能 可一键登录其他网站和应用 但...你敢用吗？",
+      "summary": "<p>A 社日前推出 Claude 账号快捷登录功能，即用户可以使用自己的 Claude 账号登录其他插件、应用或网站。该功能面向所有用户 (包括免费用户) 提供，网站或应用则需要开发者申请接...",
+      "url": "https://www.landian.news/archives/156146.html",
+      "meta": "18 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/Phoenixyin13/status/2133653363803722145?sid=ai-tweet-reply",
+      "url": "https://x.com/MaxForAI/status/2133652951256461651?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
