@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:19:43.608Z",
+  "updatedAt": "2026-12-19T05:37:47.937Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "walidboulanouar/freefall",
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "url": "https://github.com/walidboulanouar/freefall",
-      "meta": "Stars 30603"
+      "meta": "Stars 31289"
     },
     {
       "source": "Hacker News",
-      "title": "Karen AI – A plugin marketplace for entitled coding agents",
+      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://github.com/dreamiurg/karen-ai",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
       "meta": "1 points"
     },
     {
@@ -21,7 +21,7 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13730 likes"
+      "meta": "13731 likes"
     },
     {
       "source": "DEV",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/TaoRay/status/2134018416071852415?sid=ai-tweet-reply",
+      "url": "https://x.com/fxtrader/status/2134111556946505871?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
