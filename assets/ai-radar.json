@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-22T01:14:27.580Z",
-  "sourceCount": 6,
+  "updatedAt": "2026-12-22T07:51:09.640Z",
+  "sourceCount": 5,
   "items": [
     {
       "source": "GitHub",
       "title": "Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
-      "meta": "Stars 2821"
+      "meta": "Stars 2906"
     },
     {
       "source": "Hacker News",
-      "title": "Apkudo raises $105M to track the history of used phones with AI",
+      "title": "I left 100-plus AI agents alone for 323 days. What they did, and what broke",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+      "url": "https://www.pawtonomy.co/field-notes/what-100-ai-agents-did-in-323-days",
       "meta": "1 points"
     },
     {
@@ -25,27 +25,21 @@
     },
     {
       "source": "DEV",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "summary": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's...",
-      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "meta": "29 reactions"
-    },
-    {
-      "source": "蓝点网",
-      "title": "有开发者推出MITNC许可证并呼吁其他开发者使用 项目禁止Anthropic使用",
-      "summary": "<p><a href=\"https://www.landian.news/archives/156302.html\" target=\"_blank\" rel=\"noopener\">在 A 社宣...",
-      "url": "https://www.landian.news/archives/156303.html",
-      "meta": "21 Dec 2026"
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "summary": "Sometimes the fastest way to make your work look finished is also the fastest way to make people...",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+      "meta": "67 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2135167469924872431?sid=ai-tweet-reply",
+      "url": "https://x.com/dotey/status/2135102325597598023?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
+    "fetch failed",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
