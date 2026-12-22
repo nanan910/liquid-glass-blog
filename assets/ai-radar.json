@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T18:45:12.914Z",
+  "updatedAt": "2026-12-22T01:14:27.580Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "walidboulanouar/freefall",
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "meta": "Stars 38200"
+      "title": "Bndrwe/bob",
+      "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "meta": "Stars 2821"
     },
     {
       "source": "Hacker News",
-      "title": "Google introduces the new proactive Gemini agent",
+      "title": "Apkudo raises $105M to track the history of used phones with AI",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "meta": "2 points"
+      "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
@@ -28,7 +28,7 @@
       "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
       "summary": "59,151 files. 13,271,239 lines. All deleted, zero added.  That is pull request #27 on Anthropic's...",
       "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "meta": "23 reactions"
+      "meta": "29 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/MaxForAI/status/2135054470052778213?sid=ai-tweet-reply",
+      "url": "https://x.com/dotey/status/2135167469924872431?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
