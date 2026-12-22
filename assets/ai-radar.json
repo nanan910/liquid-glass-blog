@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-22T07:51:09.640Z",
-  "sourceCount": 5,
+  "updatedAt": "2026-12-22T15:39:57.775Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "Bndrwe/bob",
-      "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
-      "meta": "Stars 2906"
+      "meta": "Stars 2967"
     },
     {
       "source": "Hacker News",
-      "title": "I left 100-plus AI agents alone for 323 days. What they did, and what broke",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.pawtonomy.co/field-notes/what-100-ai-agents-did-in-323-days",
-      "meta": "1 points"
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "meta": "9 points"
     },
     {
       "source": "Hugging Face",
@@ -25,21 +25,27 @@
     },
     {
       "source": "DEV",
-      "title": "The Third Cup: My Build Passed, My First Video Didn't",
-      "summary": "Sometimes the fastest way to make your work look finished is also the fastest way to make people...",
-      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
-      "meta": "67 reactions"
+      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+      "meta": "59 reactions"
+    },
+    {
+      "source": "蓝点网",
+      "title": "A社调整Claude 5.6系列结构化输出：可能无法匹配JSON Schema 但失败仍然计费",
+      "summary": "<p>A 社在发布 Claude Opus/Sonnet 5.6 系列模型的同时，也更新面向开发者的支持文档。A 社在模型发布时调整结构化输出规则，即使开发者请求指定的 JSON Schema...",
+      "url": "https://www.landian.news/archives/156452.html",
+      "meta": "22 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2135102325597598023?sid=ai-tweet-reply",
+      "url": "https://x.com/MaxForAI/status/2135386202530517445?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "fetch failed",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
