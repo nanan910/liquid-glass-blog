@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:37:07.044Z",
+  "updatedAt": "2026-12-23T08:32:08.024Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "Bndrwe/bob",
       "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
-      "meta": "Stars 3063"
+      "meta": "Stars 3255"
     },
     {
       "source": "Hacker News",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "title": "AI models don't predict markets, they remember them",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "meta": "2 points"
+      "url": "https://delphicalpha.substack.com/p/research-ai-models-dont-predict-markets",
+      "meta": "3 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13740 likes"
+      "meta": "13743 likes"
     },
     {
       "source": "DEV",
-      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
-      "summary": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
-      "meta": "59 reactions"
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "summary": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "meta": "37 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/Kay2289123/status/2135534028862464186?sid=ai-tweet-reply",
+      "url": "https://x.com/CuiMao/status/2135566141481517204?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
