@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-23T16:24:09.601Z",
-  "sourceCount": 6,
+  "updatedAt": "2026-12-23T21:27:51.620Z",
+  "sourceCount": 5,
   "items": [
     {
       "source": "GitHub",
       "title": "Bndrwe/bob",
       "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
-      "meta": "Stars 3376"
+      "meta": "Stars 3444"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds",
+      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
+      "url": "https://vernolabs.ai/verno-index",
       "meta": "1 points"
     },
     {
@@ -25,27 +25,21 @@
     },
     {
       "source": "DEV",
-      "title": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability.",
-      "summary": "A hidden div, a 24-line test, and the trust boundary I forgot to build between product data and my agent's instructions.",
-      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
-      "meta": "27 reactions"
-    },
-    {
-      "source": "蓝点网",
-      "title": "A社调整Claude 5.6系列结构化输出：可能无法匹配JSON Schema 但失败仍然计费",
-      "summary": "<p>A 社在发布 Claude Opus/Sonnet 5.6 系列模型的同时，也更新面向开发者的支持文档。A 社在模型发布时调整结构化输出规则，即使开发者请求指定的 JSON Schema...",
-      "url": "https://www.landian.news/archives/156452.html",
-      "meta": "22 Dec 2026"
+      "title": "I run four agents from four files. Here is every line of the setup.",
+      "summary": "The complete tech-lead, developer, qa and documenter files, the setup commands, and the first ticket to run.",
+      "url": "https://dev.to/shubham399/i-run-four-agents-from-four-files-here-is-every-line-of-the-setup-56og",
+      "meta": "13 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://sopilot.net/zh/hot-tweets",
+      "url": "https://x.com/zengying1107/status/2135806765908525105?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
+    "fetch failed",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
