@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-25T01:37:17.608Z",
+  "updatedAt": "2026-12-25T08:46:17.747Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "PycKamil/skyfall",
-      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "url": "https://github.com/PycKamil/skyfall",
-      "meta": "Stars 2660"
+      "title": "yetone/alma",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "meta": "Stars 3043"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Tips to distribute AI agent product",
+      "title": "Ask HN: How to Deal with AI Anxiety",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://news.ycombinator.com/item?id=51045045",
-      "meta": "2 points"
+      "url": "https://news.ycombinator.com/item?id=51047479",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13736 likes"
+      "meta": "13738 likes"
     },
     {
       "source": "DEV",
       "title": "My account got suspended, because of my own tool 😢",
       "summary": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
       "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "meta": "61 reactions"
+      "meta": "74 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Claude Opus 5.6默认要求保留数据30天 不再向企业提供零数据留存协议",
-      "summary": "<p>A 社日前更新产品文档宣布将 Claude Opus 5.6 纳入需要额外安全监测的模型清单。按照默认政策，用户提交的提示词和模型输出至少保留 30 天用于安全监测。对于此前依赖零数据留...",
-      "url": "https://www.landian.news/archives/156544.html",
-      "meta": "24 Dec 2026"
+      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
+      "summary": "<p>Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code ...",
+      "url": "https://www.landian.news/archives/156557.html",
+      "meta": "25 Dec 2026"
     },
     {
       "source": "SoPilot",
