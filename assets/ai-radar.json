@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:21:33.936Z",
+  "updatedAt": "2026-12-25T21:28:14.270Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 4337"
+      "meta": "Stars 4733"
     },
     {
       "source": "Hacker News",
-      "title": "The impact of Elon Musk's aid cuts is beginning to emerge",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
-      "meta": "4 points"
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13739 likes"
+      "meta": "13740 likes"
     },
     {
       "source": "DEV",
       "title": "Replying to a comment is much harder now 😖",
       "summary": "Previously, replying to a comment was just:   Read the comment Write the reply Press...",
       "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-      "meta": "50 reactions"
+      "meta": "55 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://sopilot.net/zh/hot-tweets",
+      "url": "https://x.com/alicejy1/status/2136519839581712782?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
