@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-24T21:23:47.208Z",
+  "updatedAt": "2026-12-25T01:37:17.608Z",
   "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
-      "title": "Bndrwe/bob",
-      "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "url": "https://github.com/Bndrwe/bob",
-      "meta": "Stars 3809"
+      "title": "PycKamil/skyfall",
+      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "meta": "Stars 2660"
     },
     {
       "source": "Hacker News",
-      "title": "AI Chatbots choose agreement over safety when chatting about health",
+      "title": "Ask HN: Tips to distribute AI agent product",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.eurekalert.org/news-releases/1156917",
-      "meta": "1 points"
+      "url": "https://news.ycombinator.com/item?id=51045045",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13734 likes"
+      "meta": "13736 likes"
     },
     {
       "source": "DEV",
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "summary": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs.   TL;DR: I built A Gitmas Carol...",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "meta": "60 reactions"
+      "title": "My account got suspended, because of my own tool 😢",
+      "summary": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "meta": "61 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/leto_bao/status/2136130696070791482?sid=ai-tweet-reply",
+      "url": "https://x.com/lidangzzz/status/2136184769054695832?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
