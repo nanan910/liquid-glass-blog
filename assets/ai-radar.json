@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:28:14.270Z",
+  "updatedAt": "2026-12-26T01:36:52.754Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 4733"
+      "meta": "Stars 4932"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "title": "AI wrote our trading bot in a day. Making it safer took three months",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
       "meta": "1 points"
     },
     {
