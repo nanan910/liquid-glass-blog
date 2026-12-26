@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-26T08:23:50.852Z",
-  "sourceCount": 5,
+  "updatedAt": "2026-12-26T15:08:40.448Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 5531"
+      "meta": "Stars 5952"
     },
     {
       "source": "Hacker News",
-      "title": "AI Took My Job",
+      "title": "If you fear AI will kill arts degrees, you'll hate what's happening in China",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.youtube.com/watch?v=bR0S-vpuxd8",
+      "url": "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
       "meta": "1 points"
     },
     {
@@ -25,21 +25,27 @@
     },
     {
       "source": "DEV",
-      "title": "Replying to a comment is much harder now 😖",
-      "summary": "Previously, replying to a comment was just:   Read the comment Write the reply Press...",
-      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-      "meta": "61 reactions"
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
+      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "meta": "10 reactions"
+    },
+    {
+      "source": "蓝点网",
+      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
+      "summary": "<p>Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code ...",
+      "url": "https://www.landian.news/archives/156557.html",
+      "meta": "25 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/gengdaJ/status/2136683592394916113?sid=ai-tweet-reply",
+      "url": "https://x.com/KyxBtc/status/2136751235063521539?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
