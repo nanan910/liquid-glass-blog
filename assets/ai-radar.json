@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:46:30.985Z",
+  "updatedAt": "2026-12-27T09:57:08.345Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,28 +7,28 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 6194"
+      "meta": "Stars 6404"
     },
     {
       "source": "Hacker News",
-      "title": "Keep your AI agent working until it's done",
+      "title": "Ask HN: Do you think AI is capable of making VR mainstream",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://noteai.com/ai-agent-loop-prompt",
-      "meta": "1 points"
+      "url": "https://news.ycombinator.com/item?id=51072085",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13741 likes"
+      "meta": "13740 likes"
     },
     {
       "source": "DEV",
-      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge.  Notes for the...",
-      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
-      "meta": "27 reactions"
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge  A phone photo of one homework page costs...",
+      "url": "https://dev.to/pawan003/pixels-are-tokens-my-ai-tutor-got-every-answer-right-and-sentry-showed-it-wasting-67-of-its-g2",
+      "meta": "44 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2136855219971768553?sid=ai-tweet-reply",
+      "url": "https://x.com/zengying1107/status/2137081117710701036?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
