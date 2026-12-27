@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-26T23:29:06.696Z",
-  "sourceCount": 5,
+  "updatedAt": "2026-12-27T02:46:30.985Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 6129"
+      "meta": "Stars 6194"
     },
     {
       "source": "Hacker News",
-      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+      "title": "Keep your AI agent working until it's done",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "meta": "3 points"
+      "url": "https://noteai.com/ai-agent-loop-prompt",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
@@ -25,21 +25,27 @@
     },
     {
       "source": "DEV",
-      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "summary": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
-      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
-      "meta": "12 reactions"
+      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge.  Notes for the...",
+      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+      "meta": "27 reactions"
+    },
+    {
+      "source": "蓝点网",
+      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
+      "summary": "<p>Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code ...",
+      "url": "https://www.landian.news/archives/156557.html",
+      "meta": "25 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/Svwang1/status/2136943464491434008?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2136855219971768553?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
