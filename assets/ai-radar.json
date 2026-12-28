@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:18:19.793Z",
+  "updatedAt": "2026-12-28T01:31:23.410Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 6809"
+      "meta": "Stars 6940"
     },
     {
       "source": "Hacker News",
-      "title": "EU refuses to surrender frontier AI race to US and China",
+      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+      "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
       "meta": "1 points"
     },
     {
@@ -21,14 +21,14 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13745 likes"
+      "meta": "13746 likes"
     },
     {
       "source": "DEV",
       "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
       "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
       "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-      "meta": "50 reactions"
+      "meta": "52 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/qtdevlop/status/2137223229475365314?sid=ai-tweet-reply",
+      "url": "https://x.com/giantcutie666/status/2137232831462113325?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
