@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T01:31:23.410Z",
-  "sourceCount": 6,
+  "updatedAt": "2026-12-28T09:32:18.694Z",
+  "sourceCount": 5,
   "items": [
     {
       "source": "GitHub",
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 6940"
+      "meta": "Stars 7414"
     },
     {
       "source": "Hacker News",
-      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+      "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
       "meta": "1 points"
     },
     {
@@ -28,24 +28,18 @@
       "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
       "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
       "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-      "meta": "52 reactions"
-    },
-    {
-      "source": "蓝点网",
-      "title": "网友醉酒后睡着误触键盘 Claude Code担心用户身体异常于是播放语音喊醒室友",
-      "summary": "<p>Reddit 网友发帖分享自己使用 Claude Code 时遇到的有趣经历：这名网友醉酒后躺在床上等待任务完成。等待过程中网友睡着，脚碰到笔记本电脑键盘后，向 Claude Code ...",
-      "url": "https://www.landian.news/archives/156557.html",
-      "meta": "25 Dec 2026"
+      "meta": "60 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/giantcutie666/status/2137232831462113325?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2137322283740098868?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
+    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
