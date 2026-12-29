@@ -1,39 +1,51 @@
 {
-  "updatedAt": "2026-12-29T12:08:48.477Z",
-  "sourceCount": 4,
+  "updatedAt": "2026-12-29T20:18:06.425Z",
+  "sourceCount": 6,
   "items": [
     {
+      "source": "GitHub",
+      "title": "yetone/alma",
+      "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "meta": "Stars 8024"
+    },
+    {
       "source": "Hacker News",
-      "title": "Towards AI-Generated and Formally Verified Database Systems",
+      "title": "Gemini 4 Hydrogen and 4 Carbon models stolen",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://github.com/GenLang-V/GenDB-V",
-      "meta": "1 points"
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13763 likes"
+      "meta": "13762 likes"
     },
     {
       "source": "DEV",
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
       "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "meta": "48 reactions"
+      "meta": "66 reactions"
+    },
+    {
+      "source": "蓝点网",
+      "title": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
+      "summary": "<p>2026 年 12 月 29 日，A 社在帮助中心发布说明确认此前在 Claude Desktop 中运行反欺诈测试，目前这个反欺诈测试功能已经对所有用户关闭，A 社也将从服务器里删除收...",
+      "url": "https://www.landian.news/archives/156730.html",
+      "meta": "29 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/_FORAB/status/2137869996231659857?sid=ai-tweet-reply",
+      "url": "https://x.com/NFT_Chen/status/2137987639261446267?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://api.github.com/search/repositories?q=AI%20OR%20LLM%20OR%20agent%20OR%20diffusion%20created%3A%3E2026-12-22&sort=stars&order=desc&per_page=1 returned 403",
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
