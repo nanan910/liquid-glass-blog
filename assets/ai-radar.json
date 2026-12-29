@@ -1,51 +1,45 @@
 {
-  "updatedAt": "2026-12-28T20:40:28.180Z",
-  "sourceCount": 6,
+  "updatedAt": "2026-12-29T03:32:21.621Z",
+  "sourceCount": 5,
   "items": [
     {
       "source": "GitHub",
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 7654"
+      "meta": "Stars 7753"
     },
     {
       "source": "Hacker News",
-      "title": "An AI cat proposed to another on Christmas, unscripted, in a public AI town",
+      "title": "Ohio State's Risky Bet on an 'AI-First' Education",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.pawtonomy.co/wedding",
-      "meta": "1 points"
+      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "meta": "2 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13747 likes"
+      "meta": "13748 likes"
     },
     {
       "source": "DEV",
-      "title": "Over 400 comments fixed my AI audit record",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "meta": "62 reactions"
-    },
-    {
-      "source": "蓝点网",
-      "title": "Claude桌面版内置加密设备检查模块 收集设备/环境/软件等136种数据",
-      "summary": "<p>日前有开发者推出开源项目用来检测 Claude Desktop 内置的加密设备检查模块，这个加密模块会在本地收集设备、环境、软件等各方面详细信息，最终这些信息可能会被 A 社用于风控或其...",
-      "url": "https://www.landian.news/archives/156719.html",
-      "meta": "28 Dec 2026"
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "meta": "14 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/dotey/status/2137618016510570693?sid=ai-tweet-reply",
+      "url": "https://x.com/ScarletKc/status/2137686769655218256?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
+    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
