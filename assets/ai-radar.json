@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:18:06.425Z",
+  "updatedAt": "2026-12-30T01:28:20.771Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,14 +7,14 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 8024"
+      "meta": "Stars 8047"
     },
     {
       "source": "Hacker News",
-      "title": "Gemini 4 Hydrogen and 4 Carbon models stolen",
+      "title": "Delhi is at last getting serious about cleaning up its air",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "meta": "2 points"
+      "url": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
@@ -28,7 +28,7 @@
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
       "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "meta": "66 reactions"
+      "meta": "69 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/NFT_Chen/status/2137987639261446267?sid=ai-tweet-reply",
+      "url": "https://x.com/_FORAB/status/2138073193151930873?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
