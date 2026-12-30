@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:28:20.771Z",
+  "updatedAt": "2026-12-30T08:29:06.158Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "yetone/alma",
       "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "meta": "Stars 8047"
+      "meta": "Stars 8160"
     },
     {
       "source": "Hacker News",
-      "title": "Delhi is at last getting serious about cleaning up its air",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
       "meta": "1 points"
     },
     {
@@ -25,23 +25,23 @@
     },
     {
       "source": "DEV",
-      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-      "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
-      "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "meta": "69 reactions"
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "meta": "20 reactions"
     },
     {
       "source": "蓝点网",
-      "title": "Anthropic就Claude桌面版「间谍软件」事件致歉 承认超范围收集信息",
-      "summary": "<p>2026 年 12 月 29 日，A 社在帮助中心发布说明确认此前在 Claude Desktop 中运行反欺诈测试，目前这个反欺诈测试功能已经对所有用户关闭，A 社也将从服务器里删除收...",
-      "url": "https://www.landian.news/archives/156730.html",
-      "meta": "29 Dec 2026"
+      "title": "网友呼吁就Claude Desktop违规收集设备数据 向欧盟监管机构发起GDPR投诉",
+      "summary": "<p><a href=\"https://www.landian.news/archives/156730.html\" target=\"_blank\" rel=\"noopener\">就 Clau...",
+      "url": "https://www.landian.news/archives/156738.html",
+      "meta": "30 Dec 2026"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/_FORAB/status/2138073193151930873?sid=ai-tweet-reply",
+      "url": "https://x.com/_FORAB/status/2138181959960678854?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
