@@ -1,51 +1,45 @@
 {
-  "updatedAt": "2026-12-31T10:30:44.085Z",
-  "sourceCount": 6,
+  "updatedAt": "2026-12-31T18:31:41.719Z",
+  "sourceCount": 5,
   "items": [
     {
       "source": "GitHub",
       "title": "DeadInternetStudios/wet-pixels",
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "meta": "Stars 3101"
+      "meta": "Stars 3576"
     },
     {
       "source": "Hacker News",
-      "title": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+      "title": "AI-driven Reverse engineering the VT-340 and VT-330 graphics terminals",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/",
-      "meta": "2 points"
+      "url": "https://github.com/rbanffy/vt340-reverse-engineering",
+      "meta": "1 points"
     },
     {
       "source": "Hugging Face",
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13769 likes"
+      "meta": "13772 likes"
     },
     {
       "source": "DEV",
-      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
-      "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀                     ...",
-      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
-      "meta": "99 reactions"
-    },
-    {
-      "source": "蓝点网",
-      "title": "美国律所就Claude秘密收集设备信息发起集体诉讼 要求进行惩罚性赔偿",
-      "summary": "<p>2026 年 12 月 31 日，美国霍尔律师事务所 (Hall Attorneys, P.C.) 宣布在加利福尼亚州北区联邦法院对 Anthropic 提起拟议的集体诉讼，指控该公司通...",
-      "url": "https://www.landian.news/archives/156820.html",
-      "meta": "31 Dec 2026"
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "summary": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "meta": "34 reactions"
     },
     {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/giantcutie666/status/2138489447289114647?sid=ai-tweet-reply",
+      "url": "https://x.com/lidangzzz/status/2138694737003413613?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
+    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
