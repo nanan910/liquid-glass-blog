@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2027-01-01T22:08:10.154Z",
-  "sourceCount": 5,
+  "updatedAt": "2027-01-02T02:50:58.141Z",
+  "sourceCount": 6,
   "items": [
     {
       "source": "GitHub",
       "title": "DeadInternetStudios/wet-pixels",
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "meta": "Stars 5164"
+      "meta": "Stars 5349"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: A calm, accessible writing workspace with context-aware AI",
+      "title": "Reasons to be optimistic about software engineering and AI",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://writermode.io",
+      "url": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
       "meta": "1 points"
     },
     {
@@ -21,7 +21,7 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13773 likes"
+      "meta": "13774 likes"
     },
     {
       "source": "DEV",
@@ -31,15 +31,21 @@
       "meta": "57 reactions"
     },
     {
+      "source": "蓝点网",
+      "title": "A社首席技术官跨年夜就Claude隐私问题发文之前 承诺要建立用户可监督的隐私原则",
+      "summary": "<p>2026 年 12 月 31 日，Anthropic CTO 拉胡尔帕蒂尔在跨年夜发文，就近期 Claude 出现的隐私事件道歉。帕蒂尔承认公司犯下错误，用户在从官方直接得知消息前，可能...",
+      "url": "https://www.landian.news/archives/156822.html",
+      "meta": "01 Jan 2027"
+    },
+    {
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://sopilot.net/zh/hot-tweets",
+      "url": "https://x.com/TJ_Research/status/2139173407971516465?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
   "errors": [
-    "https://rsshub.rssforever.com/landiannews/tag/claude returned 504",
     "https://newsnow.busiyi.world/ returned 403",
     "https://tophub.today/c/tech returned 403"
   ]
