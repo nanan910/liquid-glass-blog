@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:50:58.141Z",
+  "updatedAt": "2027-01-02T10:01:16.107Z",
   "sourceCount": 6,
   "items": [
     {
@@ -7,13 +7,13 @@
       "title": "DeadInternetStudios/wet-pixels",
       "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "meta": "Stars 5349"
+      "meta": "Stars 5698"
     },
     {
       "source": "Hacker News",
-      "title": "Reasons to be optimistic about software engineering and AI",
+      "title": "AI Game Jam",
       "summary": "来自 Hacker News 的 AI 技术讨论或资讯线索。",
-      "url": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+      "url": "https://joinaigamejam.com/",
       "meta": "1 points"
     },
     {
@@ -21,14 +21,14 @@
       "title": "deepseek-ai/DeepSeek-R1",
       "summary": "text-generation",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-      "meta": "13774 likes"
+      "meta": "13775 likes"
     },
     {
       "source": "DEV",
       "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
       "summary": "Every green dashboard is a polite lie until you check whether the river moved.   ☕ A quick note...",
       "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
-      "meta": "57 reactions"
+      "meta": "65 reactions"
     },
     {
       "source": "蓝点网",
@@ -41,7 +41,7 @@
       "source": "SoPilot",
       "title": "热门 AI 讨论",
       "summary": "开启起爆帖自动互动 查看使用指南 AI领域起爆帖 Web3领域起爆帖 实时搜索 Discord RSS · AI 实时搜索起爆帖 搜索 · 2 积分 内置 6 类主题关键词，选择后可继续编辑。默认搜索昨日以来至少 20 赞的非回复帖子，每次只检索一页，筛选预测",
-      "url": "https://x.com/TJ_Research/status/2139173407971516465?sid=ai-tweet-reply",
+      "url": "https://x.com/cuichenghao/status/2139245715159183628?sid=ai-tweet-reply",
       "meta": "热帖"
     }
   ],
